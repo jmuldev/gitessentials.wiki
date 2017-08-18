@@ -1,0 +1,1 @@
+I want to see what a sidebar looks like.
