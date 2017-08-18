@@ -1,1 +1,5 @@
-I want to see what a sidebar looks like.
+I am a sidebar!
+
+* [[Installation]]
+    * [[Installation#contribute]]
+* [link to repository](https://github.com/jmuldev/gitessentials)
